@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0a539f5020e057444af4442a7c225d6c
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416066
+  packageName: Text Effect Engine (UGUI)
+  packageVersion: 1.0.0
+  assetPath: Assets/AniKite/TextAnimatorToolkit/Runtime/Fonts/OFL/handjet.OFL.txt
+  uploadId: 1068090

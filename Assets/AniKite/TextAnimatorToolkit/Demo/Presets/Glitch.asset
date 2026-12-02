@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 700365759, guid: 76764ae4d3db1bb44aef87e2f84cc02d, type: 3}
+  m_Name: Glitch
+  m_EditorClassIdentifier: 
+  json: '{"schema":"aktextfx/1","id":"glitch","name":"Glitch","tags":["glitch"],"seed":7,"enter":{"unit":"char","order":"random","dur":0.6,"spread":0.5,"fps":24,"tint":"#00FFF0","let":{"st":"floor(t
+    * 24)"},"tracks":[{"prop":"x","expr":"rs(1, st) * 0.3 * (1 - q)"},{"prop":"alpha","expr":"lerp(step(0.4,
+    r(2, st)), 1, q)"},{"prop":"tint","expr":"(1 - q) * step(0.6, r(3, st))"}]},"hold":{"unit":"char","fps":10,"ramp":0,"tint":"#FF2EA6","let":{"st":"floor(t
+    * 10)","on":"step(0.93, ru(1, st))"},"tracks":[{"prop":"x","expr":"on * rs(2,
+    st) * 0.12"},{"prop":"tint","expr":"on * 0.6"}]},"exit":{"unit":"char","order":"random","dur":0.5,"spread":0.5,"fps":24,"tint":"#00FFF0","let":{"st":"floor(t
+    * 24)"},"tracks":[{"prop":"x","expr":"rs(1, st) * 0.4 * q"},{"prop":"alpha","expr":"q
+    < 0.02 ? 1 : (1 - q) * step(0.3, r(2, st))"},{"prop":"sx","expr":"1 + q * rs(4,
+    st) * 0.5"},{"prop":"tint","expr":"q * 0.8"}]},"material":{"face":{"color":"#E9FFFE"}},"font":"chakra_petch","particles":[{"preset":"pixels","on":"unitIn","at":"glyphs","count":3},{"preset":"pixels","on":"unitOut","at":"glyphs","count":4}]}'

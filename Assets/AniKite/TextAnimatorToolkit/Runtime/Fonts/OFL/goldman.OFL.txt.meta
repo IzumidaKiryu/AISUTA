@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 66cc1584b23f47b448c1a42740d00c08
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416066
+  packageName: Text Effect Engine (UGUI)
+  packageVersion: 1.0.0
+  assetPath: Assets/AniKite/TextAnimatorToolkit/Runtime/Fonts/OFL/goldman.OFL.txt
+  uploadId: 1068090

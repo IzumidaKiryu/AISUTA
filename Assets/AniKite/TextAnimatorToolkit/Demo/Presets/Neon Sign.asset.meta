@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2506c6f7e0061e0438a1ca41dc5cfed8
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416066
+  packageName: Text Effect Engine (UGUI)
+  packageVersion: 1.0.0
+  assetPath: Assets/AniKite/TextAnimatorToolkit/Demo/Presets/Neon Sign.asset
+  uploadId: 1068090

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2cfd5d2780f3b054bac6d5ebf2e46900
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416066
+  packageName: Text Effect Engine (UGUI)
+  packageVersion: 1.0.0
+  assetPath: Assets/AniKite/TextAnimatorToolkit/Demo/Presets/Big Jump.asset
+  uploadId: 1068090

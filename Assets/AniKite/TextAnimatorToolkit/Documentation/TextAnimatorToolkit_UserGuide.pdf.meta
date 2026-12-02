@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f4cd5ea7cb3556140985e5d6404a50fa
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416066
+  packageName: Text Effect Engine (UGUI)
+  packageVersion: 1.0.0
+  assetPath: Assets/AniKite/TextAnimatorToolkit/Documentation/TextAnimatorToolkit_UserGuide.pdf
+  uploadId: 1068090

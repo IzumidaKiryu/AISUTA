@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 58550f4594f93614ba7073afb6ffb7be
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416066
+  packageName: Text Effect Engine (UGUI)
+  packageVersion: 1.0.0
+  assetPath: Assets/AniKite/TextAnimatorToolkit/Runtime/Fonts/OFL/stencil.OFL.txt
+  uploadId: 1068090

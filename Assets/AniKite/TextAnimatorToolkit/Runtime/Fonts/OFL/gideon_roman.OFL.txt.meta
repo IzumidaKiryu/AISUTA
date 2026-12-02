@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 753c92d65cf2f8d47b9aea4ddcc09728
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416066
+  packageName: Text Effect Engine (UGUI)
+  packageVersion: 1.0.0
+  assetPath: Assets/AniKite/TextAnimatorToolkit/Runtime/Fonts/OFL/gideon_roman.OFL.txt
+  uploadId: 1068090

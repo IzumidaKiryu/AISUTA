@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ec2f2086ebe0108409a23a29389d0f1f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416066
+  packageName: Text Effect Engine (UGUI)
+  packageVersion: 1.0.0
+  assetPath: Assets/AniKite/TextAnimatorToolkit/Demo/Presets/Glitch.asset
+  uploadId: 1068090

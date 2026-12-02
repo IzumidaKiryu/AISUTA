@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6af64d1cbfcefe34d99b9d44f92390b3
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416066
+  packageName: Text Effect Engine (UGUI)
+  packageVersion: 1.0.0
+  assetPath: Assets/AniKite/TextAnimatorToolkit/Runtime/Fonts/OFL/coiny.OFL.txt
+  uploadId: 1068090

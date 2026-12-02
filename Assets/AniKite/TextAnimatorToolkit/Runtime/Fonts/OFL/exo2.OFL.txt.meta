@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c26a565dc7b0c464eb9e213668741b1b
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416066
+  packageName: Text Effect Engine (UGUI)
+  packageVersion: 1.0.0
+  assetPath: Assets/AniKite/TextAnimatorToolkit/Runtime/Fonts/OFL/exo2.OFL.txt
+  uploadId: 1068090

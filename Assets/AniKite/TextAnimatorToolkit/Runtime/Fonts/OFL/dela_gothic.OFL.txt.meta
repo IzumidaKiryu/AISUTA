@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1a2e60de3bf7bbf43b5648b2668f7cc1
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416066
+  packageName: Text Effect Engine (UGUI)
+  packageVersion: 1.0.0
+  assetPath: Assets/AniKite/TextAnimatorToolkit/Runtime/Fonts/OFL/dela_gothic.OFL.txt
+  uploadId: 1068090
