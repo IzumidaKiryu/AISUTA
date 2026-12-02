@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8a9d1c1eb5830d2418a088bbf13a07a8
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416066
+  packageName: Text Effect Engine (UGUI)
+  packageVersion: 1.0.0
+  assetPath: Assets/AniKite/TextAnimatorToolkit/Demo/Presets/Critical Hit.asset
+  uploadId: 1068090

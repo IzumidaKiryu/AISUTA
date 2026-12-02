@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 700365759, guid: 76764ae4d3db1bb44aef87e2f84cc02d, type: 3}
+  m_Name: Coin Plus
+  m_EditorClassIdentifier: 
+  json: '{"schema":"aktextfx/1","id":"coin_plus","name":"Coin Plus","tags":["game","reward"],"seed":7,"enter":{"unit":"line","dur":0.45,"spread":0,"tracks":[{"prop":"y","expr":"(1
+    - outBack(q, 2)) * 0.8"},{"prop":"scale","expr":"lerp(0.6, 1, outBack(q, 2))"},{"prop":"alpha","expr":"clamp(q
+    * 4)"}]},"hold":{"unit":"line","ramp":0.3,"tracks":[{"prop":"y","expr":"sin(t
+    * 5) * 0.05"}]},"exit":{"unit":"line","dur":0.5,"spread":0,"tracks":[{"prop":"y","expr":"-outCubic(q)"},{"prop":"alpha","expr":"1
+    - inQuad(q)"}]},"material":{"face":{"color":"#FFE066"},"outline":{"w":0.25,"color":"#6B3E00"},"shadow":{"x":0.3,"y":-0.5,"soft":0.1,"color":"#00000099"}},"font":"sigmar","particles":[{"preset":"coin","on":"land","at":"center","count":7,"delay":0.05},{"preset":"spark","on":"hold","at":"text","count":1,"every":0.4}]}'

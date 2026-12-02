@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 700365759, guid: 76764ae4d3db1bb44aef87e2f84cc02d, type: 3}
+  m_Name: Neon Sign
+  m_EditorClassIdentifier: 
+  json: '{"schema":"aktextfx/1","id":"neon_sign","name":"Neon Sign","tags":["glitch","emotional"],"seed":7,"enter":{"unit":"char","order":"random","dur":0.9,"spread":0.6,"fps":20,"let":{"st":"floor(t
+    * 20)"},"tracks":[{"prop":"alpha","expr":"q >= 1 ? 1 : step(0.45, r(1, st)) *
+    (0.25 + 0.75 * q)"}]},"hold":{"unit":"char","fps":15,"ramp":0,"tracks":[{"prop":"alpha","expr":"1
+    - 0.05 * step(0.92, ru(3, floor(t * 15)))"}]},"exit":{"unit":"char","order":"random","dur":0.5,"spread":0.5,"fps":20,"tracks":[{"prop":"alpha","expr":"q
+    <= 0 ? 1 : step(0.5, r(2, floor(t * 20))) * (1 - q)"}]},"material":{"face":{"color":"#E8FFFF"},"outline":{"w":0.1,"color":"#0090A0"},"glow":{"power":0.6,"outer":0.5,"color":"#00E5FFCC"}},"font":"tilt_neon","particles":[{"preset":"spark","on":"unitLand","at":"glyphs","count":3,"color":["#B8FFFF","#00E5FF"],"size":0.8},{"preset":"lightning","on":"hold","at":"text","count":1,"every":0.9,"size":0.7,"color":["#00E5FF","#B8FFFF"],"back":true}]}'

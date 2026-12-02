@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b81d3fe41117f5c47ac936a773be43e0
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416066
+  packageName: Text Effect Engine (UGUI)
+  packageVersion: 1.0.0
+  assetPath: Assets/AniKite/TextAnimatorToolkit/Runtime/Fonts/OFL/pacifico.OFL.txt
+  uploadId: 1068090

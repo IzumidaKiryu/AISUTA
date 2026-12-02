@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d6fc19d612e38bd49a604033c211759a
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416066
+  packageName: Text Effect Engine (UGUI)
+  packageVersion: 1.0.0
+  assetPath: Assets/AniKite/TextAnimatorToolkit/Runtime/Fonts/OFL/protest_guerrilla.OFL.txt
+  uploadId: 1068090

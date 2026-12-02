@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d1e28f33e9b46c643bc23b6d46e88f0a
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416066
+  packageName: Text Effect Engine (UGUI)
+  packageVersion: 1.0.0
+  assetPath: Assets/AniKite/TextAnimatorToolkit/Runtime/Fonts/OFL/bangers.OFL.txt
+  uploadId: 1068090

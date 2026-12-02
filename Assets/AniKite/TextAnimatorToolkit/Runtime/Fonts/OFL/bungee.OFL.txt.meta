@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 14a19901d44630643be69ca7c3c6dcb4
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416066
+  packageName: Text Effect Engine (UGUI)
+  packageVersion: 1.0.0
+  assetPath: Assets/AniKite/TextAnimatorToolkit/Runtime/Fonts/OFL/bungee.OFL.txt
+  uploadId: 1068090

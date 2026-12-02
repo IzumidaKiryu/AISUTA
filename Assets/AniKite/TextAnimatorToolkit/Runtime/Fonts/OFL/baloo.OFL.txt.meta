@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4746113fe6d02a541b613e280ff55d05
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416066
+  packageName: Text Effect Engine (UGUI)
+  packageVersion: 1.0.0
+  assetPath: Assets/AniKite/TextAnimatorToolkit/Runtime/Fonts/OFL/baloo.OFL.txt
+  uploadId: 1068090

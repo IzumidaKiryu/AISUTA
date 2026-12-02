@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 700365759, guid: 76764ae4d3db1bb44aef87e2f84cc02d, type: 3}
+  m_Name: Big Jump
+  m_EditorClassIdentifier: 
+  json: '{"schema":"aktextfx/1","id":"big_jump","name":"Big Jump","tags":["pop","game"],"seed":7,"enter":{"unit":"char","dur":0.95,"spread":0.35,"let":{"s1":"q
+    / 0.5","s2":"(q - 0.5) / 0.26","s3":"(q - 0.76) / 0.14","jy":"q < 0.5 ? 7.666
+    * s1 * s1 - 9.266 * s1 + 1.6 : q < 0.76 ? -0.24 * 4 * s2 * (1 - s2) : q < 0.9
+    ? -0.06 * 4 * s3 * (1 - s3) : 0","imp":"exp(-pow((q - 0.5) / 0.035, 2)) + 0.6
+    * exp(-pow((q - 0.76) / 0.03, 2))","sq":"1 - 0.3 * imp"},"tracks":[{"prop":"y","expr":"jy
+    + (1 - sq) / 2"},{"prop":"sy","expr":"sq"},{"prop":"sx","expr":"1 + 0.24 * imp"},{"prop":"rot","expr":"q
+    < 0.5 ? rs(21) * 28 * sin(PI * s1) : 0"},{"prop":"alpha","expr":"clamp(q * 7)"}]},"hold":{"unit":"char","ramp":0.3,"tracks":[{"prop":"y","expr":"sin(t
+    * 5 + i * 0.6) * 0.04"}]},"exit":{"unit":"char","order":"forward","dur":0.7,"spread":0.5,"tracks":[{"prop":"y","expr":"inQuad(q)
+    * 3"},{"prop":"rot","expr":"rs(5) * 40 * inQuad(q)"},{"prop":"alpha","expr":"1
+    - inCubic(q)"}]},"font":"grandstander","particles":[{"preset":"dust","on":"unitLand","at":"glyphs","count":3,"size":0.6}]}'
